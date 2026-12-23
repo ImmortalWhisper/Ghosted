@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This project has moved to **[Ghosted in Sunbird-Plugins](https://github.com/ImmortalWhisper/Sunbird-Plugins/tree/main/plugins/Ghosted)**. Find [current downloads and compatibility notes](https://github.com/ImmortalWhisper/Sunbird-Plugins#readme) there. This archive keeps previous releases available.
+
 # Ghosted
 
 A private reminder next to unanswered one-to-one DMs in Sunbird on Windows x64. A purple ghost means you have the next turn. Choose **I am waiting for them** to show a gold ghost when you sent the last message, or **Either person** to show both. The badge does not infer whether anyone read a message.
